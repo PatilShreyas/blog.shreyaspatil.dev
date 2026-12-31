@@ -31,7 +31,7 @@
     "sharp": "^0.34.5",
     "slugify": "^1.6.6",
     "tailwindcss": "^4.1.18",
-    "vite": "^8.0.8",
+    "vite": "^8.4.6",
     "wrangler": "^4.83.0"
   },
   "devDependencies": {
